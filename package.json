@@ -1,12 +1,12 @@
 {
-  "name": "claude-code-conversation-search-mcp",
+  "name": "@iflow-mcp/tonysimonovsky-claude-code-conversation-search-mcp",
   "version": "1.2.1",
   "type": "module",
   "description": "Never lose your Claude Code conversations again. Search across all projects, find old chats, and resume where you left off.",
   "mcpName": "io.github.TonySimonovsky/claude-code-conversation-search-mcp",
   "main": "lib/index.js",
   "bin": {
-    "claude-code-conversation-search": "./bin/claude-code-conversation-search"
+    "iflow-mcp-tonysimonovsky-claude-code-conversation-search-mcp": "./bin/claude-code-conversation-search"
   },
   "files": [
     "lib/",
